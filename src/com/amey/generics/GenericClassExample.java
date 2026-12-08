@@ -5,7 +5,7 @@ public class GenericClassExample {
 
     static void main() {
         System.out.println("Hi");
-        Box b = new Box(10);
+        Box<Integer> b = new Box<Integer>(10);
         //        Box b = new Box("Hiiii");
         System.out.println("b.item="+b.item);
     }
