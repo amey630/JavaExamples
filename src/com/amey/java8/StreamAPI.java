@@ -17,14 +17,15 @@ public class StreamAPI {
 								
 				System.out.println("\n----doubleit----");
 				values.forEach(p -> doubleIt(p));
+				System.out.println("\n----doubleit 2 ----");
 				values.forEach(StreamAPI::doubleIt);
 				
 				System.out.println();
 				
 				System.out.println("----Stream API----");
 				Optional<Integer> o = values.stream().findFirst();
-				System.out.println(o);
-				System.out.println(o.get());
+				System.out.println("findFirst = " + o);
+				System.out.println("findFirst = " + o.get());
 				
 				
 				System.out.println("FindAny = "+values.stream().filter(p -> p==6).findAny());
@@ -43,7 +44,7 @@ public class StreamAPI {
 				System.out.print("\n----Skip first 2----");
 				values.stream().skip(2).forEach(System.out::print);
 				
-				System.out.print("\n----For each ordered(process in same order od occurence)----");
+				System.out.print("\n----For each ordered(process in same order of occurrence)----");
 				values.stream().forEachOrdered(System.out::print);
 				
 				
